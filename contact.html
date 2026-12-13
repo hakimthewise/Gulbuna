@@ -1,0 +1,111 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f4">
+    <meta name="description" content="Gulbuna provides generator diagnostics, repairs, and routine maintenance for homes and businesses.">
+    <title>Gulbuna | Generator service that keeps you ready</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+<body>
+<header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Gulbuna home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <path d="M20.1 3.5 8.3 20.1h8.1l-1 12.4 12.3-17h-8.3l.7-12Z" fill="currentColor"/>
+            </svg>
+          </span>
+          <span>Gulbuna<span class="brand-period">.</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+          <span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="leadership.html">Leadership</a>
+          <a href="achievements.html">Achievements</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html" class="nav-cta">Get in touch <span aria-hidden="true">â†—</span></a>
+        </nav>
+      </div>
+    </header>
+<main>
+<section class="contact section-pad" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow">LET'S GET YOU READY</p>
+            <h2>Tell us what<br>you <span>need.</span></h2>
+            <p>Need a maintenance visit, generator troubleshooting, or just a little guidance? Send a note and weâ€™ll take it from there.</p>
+            <div class="contact-note">
+              <span class="contact-note-icon" aria-hidden="true">âœ³</span>
+              <span><strong>Not sure where to start?</strong><small>Thatâ€™s okay. Tell us a little about your generator and weâ€™ll help you figure out the next step.</small></span>
+            </div>
+            <div class="contact-methods" aria-label="Contact Gulbuna directly">
+              <a class="contact-method" href="tel:+17062242276">
+                <span class="contact-method-icon" aria-hidden="true">â˜Ž</span>
+                <span><small>CALL US</small><strong>706-224-2276</strong></span>
+              </a>
+              <a class="contact-method" href="mailto:hakimnazaritv@gmail.com">
+                <span class="contact-method-icon" aria-hidden="true">âœ‰</span>
+                <span><small>EMAIL US</small><strong>hakimnazaritv@gmail.com</strong></span>
+              </a>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" placeholder="Jane Smith" autocomplete="name" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" placeholder="jane@example.com" autocomplete="email" required>
+            </div>
+            <div class="form-row">
+              <label for="service">What can we help with?</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service</option>
+                <option>Residential generator</option>
+                <option>Commercial generator</option>
+                <option>Routine maintenance</option>
+                <option>I'm not sure yet</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">A few details</label>
+              <textarea id="message" name="message" rows="3" placeholder="Tell us whatâ€™s going on..." required></textarea>
+            </div>
+            <button type="submit" class="button button-dark form-submit">Send a service request <span aria-hidden="true">â†—</span></button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+            <p class="form-disclaimer">This form is a front-end preview and needs to be connected to Gulbunaâ€™s business email or form service before launch.</p>
+          </form>
+        </div>
+      </section>
+</main>
+<footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none"><path d="M20.1 3.5 8.3 20.1h8.1l-1 12.4 12.3-17h-8.3l.7-12Z" fill="currentColor"/></svg>
+            </span>
+            <span>Gulbuna<span class="brand-period">.</span></span>
+          </a>
+          <p>Generator support for a more prepared home and business.</p>
+        </div>
+        <div class="footer-links">
+          <div><span class="footer-heading">EXPLORE</span><a href="services.html">Services</a><a href="about.html">About us</a><a href="leadership.html">Leadership</a><a href="achievements.html">Achievements</a><a href="reviews.html">Reviews</a></div>
+          <div><span class="footer-heading">GET IN TOUCH</span><a href="contact.html">Request service</a><a href="contact.html">Ask a question</a><a href="tel:+17062242276">706-224-2276</a><a href="mailto:hakimnazaritv@gmail.com">hakimnazaritv@gmail.com</a></div>
+        </div>
+        <a class="back-to-top" href="index.html" aria-label="Back to top">â†‘</a>
+      </div>
+      <div class="container footer-bottom"><span>Â© <span id="current-year"></span> Gulbuna. All rights reserved.</span><span>DEPENDABLE POWER STARTS WITH PREPAREDNESS.</span></div>
+    </footer>
+</body>
+</html>
